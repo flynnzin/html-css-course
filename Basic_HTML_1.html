@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Basic HTML 1 — Versão da Nicole</title>
+</head>
+<body>
+
+  <!-- ==== Ênfase de texto ==== -->
+  <h2>Ênfase</h2>
+  <p><b>Negrito com &lt;b&gt;</b></p>
+  <p><i>Itálico com &lt;i&gt;</i></p>
+  <p><u>Sublinhado com &lt;u&gt;</u></p>
+  <p>
+    Frase combinada: <b>bold</b>, <i>italic</i> e <u>underlined</u>.
+  </p>
+
+  <hr>
+
+  <!-- ==== Cores usando <font> (nome e hex) ==== -->
+  <h2>Cores</h2>
+  <!-- por nome -->
+  <p><font color="teal">Cor definida por nome: teal.</font></p>
+  <!-- por hexadecimal -->
+  <p><font color="#CC33FF">Cor definida por hex: #CC33FF.</font></p>
+
+  <hr>
+
+  <!-- ==== Fontes com face ==== -->
+  <h2>Fontes (face)</h2>
+  <p><font face="Trebuchet MS">Texto na fonte Trebuchet MS.</font></p>
+  <p><font face="Georgia">Texto na fonte Georgia.</font></p>
+
+  <!-- ==== Fonte + Cor no mesmo <font> ==== -->
+  <p><font face="Tahoma" color="#1E90FF">Tahoma com cor azul (#1E90FF).</font></p>
+
+  <hr>
+
+  <!-- ==== Tamanhos 2, 4 e 6 ==== -->
+  <h2>Tamanhos (size)</h2>
+  <p><font face="Verdana" size="2">Size 2 (menor).</font></p>
+  <p><font face="Verdana" size="4">Size 4 (médio).</font></p>
+  <p><font face="Verdana" size="6">Size 6 (maior).</font></p>
+
+  <hr>
+
+  <!-- ==== Imagem com alt + teste do src quebrado ==== -->
+  <h2>Imagem com alt</h2>
+  <!-- Versão correta: coloque um arquivo chamado paisagem.jpg na mesma pasta -->
+  <img src="paisagem.jpg" alt="Foto de uma paisagem montanhosa ao pôr do sol." width="320" height="200">
+
+  <h3>Teste do alt (src propositalmente errado)</h3>
+  <!-- Observação: trocamos 'src' por 'sc' para simular erro -->
+  <img sc="paisagem.jpg" alt="A imagem não carregou — este é o texto alternativo.">
+
+  <hr>
+
+  <!-- Nota didática -->
+  <p>
+    <i>Observação:</i> a tag <code>&lt;font&gt;</code> é legada (pré-HTML5).
+    Em CSS moderno, faria-se algo como <code>style="color:#CC33FF;"</code> ou classes.
+  </p>
+
+</body>
+</html>
